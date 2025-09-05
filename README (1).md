@@ -1,17 +1,8 @@
+The study reviewed sustainable packaging solutions in the apparel and footwear industry. The data was collected from 574 apparel and footwear brand websites, analysing there sustainability reports using a Python web scraper, leading to the creation of the 7R’s Sustainable Packaging Framework.
 
-# Technical Overview
-
-This document outlines the technical aspects of the project focusing on the methodology, data collection, tools used, data analysis, and output generation.
-
-## Methodology
-This project implements a **systematic review process** to identify and analyze sustainable packaging solutions within the apparel and footwear industry.  
-The process was carried out in **five key stages**:
-
-1. **Planning the Search** – Defining criteria and data sources.  
-2. **Executing the Search** – Using an automated Python web scraper to collect initial data.  
-3. **Screening Records** – Filtering non-English and secondary sources.  
-4. **Data Analysis** – Manual inspection and thematic clustering of data.  
-5. **Synthesis & Reporting** – Generating final findings and framework.  
+An additional reference for this project:
+- **Jestratijevic, I., Maystorovich I., Urška Vrabič-Brodnjak (2022)**. *The 7 Rs sustainable packaging framework: Systematic review of sustainable packaging solutions in the apparel and footwear industry*. *Journal Title*, *Volume*(Issue), pages.  
+  [ScienceDirect link](https://www.sciencedirect.com/science/article/abs/pii/S2352550921003602)
 
 ## Data Collection
 - A **Python-based web scraper** was developed to gather data from official brand websites and sustainability reports.  
